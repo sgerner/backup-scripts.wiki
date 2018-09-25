@@ -63,7 +63,7 @@ Save and close the file (e.g. ctrl+x and y for nano).
 ## 4. Transfer script to if-up.d and make executable
 if-up.d is a folder that holds scripts that will always trigger upon network connection. Unless you are logged in as root, you will need to do this with elevated permissions. 
 ```
-cp /path/to/downloaded/script /etc/network/if-up.d
+sudo cp /path/to/downloaded/script /etc/network/if-up.d
 sudo chmod a+x /etc/network/if-up.d/ssh-backup-on-wifi
 ```
 
